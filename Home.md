@@ -1,1 +1,1 @@
-Welcome to the my_scripts wiki!
+记录下使用过程
