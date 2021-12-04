@@ -73,7 +73,12 @@ wget https://mirrors.huaweicloud.com/chromium-browser-snapshots/Linux_x64/884014
 rm  -f ./chrome-linux.zip
 ```
 
-### 运行容器
+## 拉nvjdc docker 镜像
+```
+sudo docker pull feverrun/nvjdc:1.2
+```
+
+### 运行nvjdc容器
 ```
 sudo docker run --name nvjdc -p 5800:80 -d -v /root/nvjdc:/app -v /etc/localtime:/etc/localtime:ro -it --privileged=true --restart always feverrun/nvjdc:1.2
 ```
@@ -81,9 +86,4 @@ sudo docker run --name nvjdc -p 5800:80 -d -v /root/nvjdc:/app -v /etc/localtime
 ### 查看日志
 ```
 sudo docker logs -f nvjdc
-```
-
-## 拉nvjdc docker 镜像
-```
-sudo docker pull feverrun/nvjdc:1.2
 ```
