@@ -73,7 +73,7 @@ wget https://mirrors.huaweicloud.com/chromium-browser-snapshots/Linux_x64/884014
 rm  -f ./chrome-linux.zip
 ```
 
-## 拉nvjdc docker 镜像
+## 拉取nvjdc镜像
 ```
 sudo docker pull feverrun/nvjdc:1.2
 ```
