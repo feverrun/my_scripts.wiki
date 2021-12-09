@@ -8,9 +8,13 @@ curl -fsSL https://get.docker.com | bash -s docker --mirror Aliyun
 curl -sSL https://get.daocloud.io/docker | sh
 ```
 
-
 ## 安装nvjdc
 ### 拉取nvjdc源码
+1.7版本(稳定推荐)
+```
+git clone https://ghproxy.com/https://github.com/feverrun/nvjdcdocker.git /root/nvjdc
+```
+最新版本(可能不稳定)
 ```
 git clone https://ghproxy.com/https://github.com/NolanHzy/nvjdcdocker.git /root/nvjdc
 ```
