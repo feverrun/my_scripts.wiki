@@ -73,7 +73,9 @@ wget -O Config.json https://ghproxy.com/https://raw.githubusercontent.com/feverr
 ### 创建chromium文件夹并下载chromium文件
 ```
 cd /root/nvjdc && mkdir -p  .local-chromium/Linux-884014 && cd .local-chromium/Linux-884014
+
 wget https://mirrors.huaweicloud.com/chromium-browser-snapshots/Linux_x64/884014/chrome-linux.zip && unzip chrome-linux.zip
+
 rm  -f ./chrome-linux.zip
 ```
 
