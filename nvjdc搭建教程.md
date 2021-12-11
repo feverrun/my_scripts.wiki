@@ -10,11 +10,11 @@ curl -sSL https://get.daocloud.io/docker | sh
 
 ## 安装nvjdc
 ### 拉取nvjdc源码
-1.7版本(稳定推荐)
+1.8版本(稳定推荐)
 ```
-git clone https://ghproxy.com/https://github.com/feverrun/nvjdcdocker.git /root/nvjdc
+git clone -b 1.8 https://ghproxy.com/https://github.com/feverrun/nvjdcdocker.git /root/nvjdc
 ```
-最新版本(可能不稳定)
+图形验证版本
 ```
 git clone https://ghproxy.com/https://github.com/NolanHzy/nvjdcdocker.git /root/nvjdc
 ```
