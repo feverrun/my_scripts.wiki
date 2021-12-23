@@ -4,7 +4,9 @@
 ### 使用官方安装脚本自动安装docker环境
 ```
 curl -fsSL https://get.docker.com | bash -s docker --mirror Aliyun
+```
 或
+```
 curl -sSL https://get.daocloud.io/docker | sh
 ```
 
@@ -22,7 +24,8 @@ git clone -b 2.0 https://ghproxy.com/https://github.com/feverrun/nvjdcdocker.git
 ### 创建Config.json文件
 ```
 cd /root/nvjdc && mkdir -p Config && cd Config
-
+```
+```
 wget -O Config.json https://ghproxy.com/https://raw.githubusercontent.com/feverrun/cdn/main/config/Config.json
 ```
 ### 根据自身情况配置Config.json文件
@@ -73,9 +76,11 @@ wget -O Config.json https://ghproxy.com/https://raw.githubusercontent.com/feverr
 ### 创建chromium文件夹并下载chromium文件
 ```
 cd /root/nvjdc && mkdir -p  .local-chromium/Linux-884014 && cd .local-chromium/Linux-884014
-
+```
+```
 wget https://mirrors.huaweicloud.com/chromium-browser-snapshots/Linux_x64/884014/chrome-linux.zip && unzip chrome-linux.zip
-
+```
+```
 rm  -f ./chrome-linux.zip
 ```
 
