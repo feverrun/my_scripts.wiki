@@ -96,7 +96,7 @@ sudo docker pull feverrun/nvjdc:1.2
 
 ### 运行nvjdc容器
 ```
-sudo docker run --name nvjdc -p 5800:80 -dit -v /root/nvjdc:/app -v /etc/localtime:/etc/localtime:ro --restart always feverrun/nvjdc:1.2
+sudo docker run --name nvjdc -p 58000:80 -dit -v /root/nvjdc:/app -v /etc/localtime:/etc/localtime:ro --restart always feverrun/nvjdc:1.2
 ```
 
 ### 查看日志
