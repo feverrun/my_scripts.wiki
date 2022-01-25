@@ -16,17 +16,22 @@ curl -sSL https://get.daocloud.io/docker | sh
 ```
 git clone -b 1.8 https://ghproxy.com/https://github.com/feverrun/nvjdcdocker.git /root/nvjdc
 ```
-图形验证版本
+可用socks代理版本
 ```
-git clone -b 2.0 https://ghproxy.com/https://github.com/feverrun/nvjdcdocker.git /root/nvjdc
+git clone https://ghproxy.com/https://github.com/feverrun/nvjdcdocker.git /root/nvjdc
 ```
 
 ### 创建Config.json文件
 ```
 cd /root/nvjdc && mkdir -p Config && cd Config
 ```
+1.8~2.0版本配置
 ```
 wget -O Config.json https://ghproxy.com/https://raw.githubusercontent.com/feverrun/cdn/main/config/Config.json
+```
+2.2~2.4版本配置
+```
+wget -O Config.json https://ghproxy.com/https://raw.githubusercontent.com/feverrun/cdn/main/config/config/Config.json
 ```
 ### 根据自身情况配置Config.json文件
 ```
