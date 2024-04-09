@@ -16,7 +16,6 @@ nolanhzy/nark:latest
 ## pro
 ```
 sudo docker run -dit \
-
 --name pro -p 58001:5016 \
 -v /root/proData:/app/Data \
 -e Prolic=第2步获取的Proid \
