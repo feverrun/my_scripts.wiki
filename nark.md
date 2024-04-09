@@ -8,8 +8,8 @@
 
 
 ## pro
-`
-sudo docker run -id \
+```
+sudo docker run -did \
 
 --name pro -p 58001:5016 \
 -v /root/proData:/app/Data \
@@ -19,5 +19,5 @@ sudo docker run -id \
 -e ServerProxy=这里填写反代地址 \
 --restart=always \
 --privileged=true \
-nolanhzy/pro:latest
-`
+feverrun/pro:2.7.5
+```
