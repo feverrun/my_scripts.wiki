@@ -24,5 +24,5 @@ sudo docker run -dit \
 -e ServerProxy=这里填写反代地址 \
 --restart=always \
 --privileged=true \
-feverrun/pro:2.7.5
+nolanhzy/pro:latest
 ```
